@@ -1,4 +1,4 @@
-<h2 align="center">Hi there, I’m Ryan.</h2>
+<h2 align="center">Hi there, I’m Ryan. (19.12.2026)</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/S0ME2/S0ME2/output/pacman-contribution-graph-dark.svg">
